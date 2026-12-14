@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-14T16:45:48.326Z",
+  "releases": 39,
+  "first_vintage": "2015-02-01",
+  "last_vintage": "2026-10-01",
+  "rows_first": 946,
+  "rows_last": 2203,
+  "projects": 5345,
+  "observations": 46094,
+  "events": 21381,
+  "completed_with_first_projection": 1492,
+  "completed_later_than_first_projection": 871,
+  "completed_later_share": 0.584,
+  "median_months_first_projection_to_actual": 2,
+  "median_months_when_later": 8,
+  "completed_more_than_12_months_later": 255
+}

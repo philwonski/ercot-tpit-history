@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "ERCOT TPIT history: 39 releases of ERCOT's Transmission Project and Information Tracking workbook, 2015-2026"
+authors:
+  - name: "Substation Scout"
+    website: "https://substationscout.com/"
+url: "https://substationscout.com/grid-stats/ercot-transmission-project-list/"
+license: CC-BY-4.0
+date-released: "2026-12-14"
+version: "2026-10-01"
+keywords: [ERCOT, Texas, transmission, TPIT, electric grid, open data]
