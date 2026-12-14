@@ -49,6 +49,8 @@ obs[obs.tpit_project == "4005"]          # one project across releases
 
 Source: ERCOT, Transmission Project and Information Tracking workbooks, [ercot.com/gridinfo/planning](https://www.ercot.com/gridinfo/planning), including ERCOT's archive of earlier releases. Public workbook values reproduced with citations; each release's file name, URL and SHA-256 are in `releases.csv`.
 
+ERCOT's [Terms of Use](https://www.ercot.com/help/terms) (section 5) allow raw data from public parts of ercot.com to be used, reproduced and redistributed in compilations. ERCOT does not guarantee the accuracy of compilations, including this one. "ERCOT" is used here only to name the source; this is not an ERCOT product.
+
 The compilation (the alignment across releases, the change log and the documentation) is released under [CC BY 4.0](LICENSE). Please credit **Substation Scout** and link to https://substationscout.com/grid-stats/ercot-transmission-project-list/.
 
 ## Citation
