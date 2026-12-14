@@ -51,7 +51,7 @@ Source: ERCOT, Transmission Project and Information Tracking workbooks, [ercot.c
 
 ERCOT's [Terms of Use](https://www.ercot.com/help/terms) (section 5) allow raw data from public parts of ercot.com to be used, reproduced and redistributed in compilations. ERCOT does not guarantee the accuracy of compilations, including this one. "ERCOT" is used here only to name the source; this is not an ERCOT product.
 
-The compilation (the alignment across releases, the change log and the documentation) is released under [CC BY 4.0](LICENSE). Please credit **Substation Scout** and link to https://substationscout.com/grid-stats/ercot-transmission-project-list/.
+The compilation (the alignment across releases, the change log and the documentation) is released under [CC BY 4.0](LICENSE) (attribution and source notice in [NOTICE](NOTICE)). Please credit **Substation Scout** and link to https://substationscout.com/grid-stats/ercot-transmission-project-list/.
 
 ## Citation
 
